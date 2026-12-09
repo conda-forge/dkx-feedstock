@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.16.1"
+  version: "3.0.0"
   python_min: "3.11"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/dkx/dkx-${{ version }}.tar.gz
-  sha256: 0a4a746ab6963afc28dc050dccbf9c36bc2e37f3bb76b8ae54e1a194acaad030
+  sha256: 53f3be17d3d0763cb36edc98b048c981a8811ba60e6eb84ef11043f9732f0d45
 
 build:
   number: 0
