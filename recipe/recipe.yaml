@@ -27,14 +27,14 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - jax
+    - jax >=0.6.2
     - numpy >=2.1
     - scipy
     - h5py
     - netcdf4
     - matplotlib-base
     - rich >=13.0
-    - solvax >=0.35.3
+    - solvax >=0.40.0
 
 tests:
   - python:
